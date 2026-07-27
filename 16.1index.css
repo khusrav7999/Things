@@ -1,0 +1,290 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    
+}
+img{
+max-width: 100%;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.vivo{
+    display: flex;
+    height: 50vh;
+}
+.w-50{
+    width: 50%;
+}
+
+
+
+
+
+button{
+    background-color: rgb(46, 130, 46);
+    color: white;
+    border: 1px solid rgb(46, 130, 46);
+    font-size: 20px;
+    border-radius: 10px;
+    padding:10px 80px;
+
+} */
+
+
+ /* dsxfcghbj */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: 'Helvetica Neue',Arial, sans-serif;
+    color: #333333;}
+
+.container{
+    max-width:1200px;
+    width: 100%;
+    margin:auto;
+    padding:0 15px; 
+ 
+}
+@media(max-width:520px){
+    h1{
+        text-align: center;
+    }
+}
+img{
+    width:100%;  
+}
+@media(max-width:740px){
+    img{width: 450px; 
+    }
+}
+
+.vivo{
+    display:flex;
+    justify-content: space-evenly;
+    align-items:center;
+ /* f  */ gap:40px; 
+    padding:60px 0; 
+}
+@media(max-width:750px){
+    .vivo{
+        display:grid;
+    }
+}
+
+
+
+
+ .w50{
+    flex:1;          /*   zdfsxhj */
+} 
+@media(max-width:750px){
+    .w50{
+        display:grid;
+    }
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+}
+
+ button{
+    background:green;
+    color:white;
+    border:none;
+    padding:12px 40px;
+    border-radius:10px;
+    margin-top:20px;
+    font-size: large;
+} 
+
+
+.button2{
+    background:white;
+    color:green;
+    border: 1px solid green;
+    padding:12px 40px;
+    border-radius:10px;
+    margin-top:20px;
+    font-size: large;
+} 
+
+@media(max-width:750px){
+    .button2{
+        padding: 10px;
+    }
+}
+.select{
+    background-color: green; 
+    color: #fff;
+}
+@media(max-width:396px){
+    .select{
+        margin-left: 100px;
+
+    }
+}
+
+
+
+
+/* htgrfwvcevebvbje*/
+
+.fa-circle-check {
+    color: #2D6A4F;
+}
+
+.call {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: whitesmoke;
+    padding: 40px 90px;
+    width: auto;
+  
+}
+/* @media(max-width:670px){
+    .call{
+        display:grid;
+        background-color: white;
+    }
+} */
+
+@media(max-width:750px){
+    .call{
+         display:grid; 
+        /* background-color: white; */
+        padding: 10px;
+        text-align: center;
+        width: auto;
+    }
+}
+
+
+p {
+    margin-top: 10px;
+}
+.knopka {
+    background:green;
+    color:white;
+    border:none;
+    padding:15px 80px;
+    border-radius:10px;
+    font-size: large;
+}
+ @media(max-width:830px){
+    .knopka{
+        /* display:grid; */
+        /* padding:15px 40px; */
+        text-align: center;
+
+    }
+} 
+
+
+.ull{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+@media(max-width:660px){
+    .ull{
+        display: none;
+    }
+}
+
+.ulll{
+    gap:20px;
+    list-style:none;
+}
+
+footer{
+    display:flex;
+    justify-content:space-between; 
+    align-items:center;
+}
+@media(max-width:790px){
+    /* ul{
+        display: none;
+    } */
+}
+@media(max-width:785px){
+    footer{
+        display:grid;
+    }
+}
+
+
+
+    .class{
+        display: flex;
+        justify-content: space-around;
+    }
+    @media(max-width:750px){
+        .class{
+            display:grid;
+            padding:12px 40px;
+        }
+    }
+
+    @media(max-width:750px){
+        .d{
+            display:grid;
+        }
+    }
+    /* @media(max-width:749px){
+        i {
+            font-size: 15px;
+        }
+    } @media(max-width:749px){
+        .d{
+            font-size: small;
+        }
+    } */
+
+ 
+
+    @media(max-width:749px){
+        .grew{
+           text-align: center;
+        }
+    }
+
+    @media(max-width:749px){
+        .go{
+           font-size: 25px;
+        }
+    }
+
+    /* @media(max-width:660px){
+        .size{
+           font-size: small;
+        }
+    } */
